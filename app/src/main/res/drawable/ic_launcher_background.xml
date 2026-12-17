@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- 그림의 보라색 그라데이션을 키워 흐린 이미지: 그림 가장자리와 자연스럽게 이어진다. -->
+<!-- 그림 배경과 같은 단색(크림색) 이미지. -->
 <bitmap xmlns:android="http://schemas.android.com/apk/res/android"
     android:gravity="fill"
     android:src="@drawable/ic_launcher_bg_art" />
